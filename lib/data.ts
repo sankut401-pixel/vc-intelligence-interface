@@ -4,7 +4,7 @@ export const COMPANIES: Company[] = [
   {
     id: "orbit-ai",
     name: "Orbit AI",
-    website: "https://orbit.ai",
+    website: "https://vercel.com",
     sector: "AI Infrastructure",
     location: "San Francisco, US",
     stage: "Series A",
@@ -17,7 +17,7 @@ export const COMPANIES: Company[] = [
   {
     id: "lumen-bio",
     name: "Lumen Bio",
-    website: "https://www.lumen.bio",
+    website: "https://supabase.com",
     sector: "Biotech",
     location: "Boston, US",
     stage: "Seed",
@@ -30,7 +30,7 @@ export const COMPANIES: Company[] = [
   {
     id: "stackfleet",
     name: "StackFleet",
-    website: "https://stackfleet.com",
+    website: "https://stripe.com",
     sector: "Logistics SaaS",
     location: "Austin, US",
     stage: "Series A",
@@ -43,7 +43,7 @@ export const COMPANIES: Company[] = [
   {
     id: "finch-grid",
     name: "Finch Grid",
-    website: "https://finchgrid.io",
+    website: "https://www.digitalocean.com",
     sector: "Climate Tech",
     location: "Denver, US",
     stage: "Seed",
@@ -56,7 +56,7 @@ export const COMPANIES: Company[] = [
   {
     id: "nova-trust",
     name: "Nova Trust",
-    website: "https://novatrust.security",
+    website: "https://www.cloudflare.com",
     sector: "Cybersecurity",
     location: "New York, US",
     stage: "Series B",
@@ -69,7 +69,7 @@ export const COMPANIES: Company[] = [
   {
     id: "mentorloopx",
     name: "MentorLoopX",
-    website: "https://mentorloopx.com",
+    website: "https://www.twilio.com",
     sector: "Future of Work",
     location: "Remote, US",
     stage: "Pre-Seed",
@@ -82,7 +82,7 @@ export const COMPANIES: Company[] = [
   {
     id: "pulse-ops",
     name: "Pulse Ops",
-    website: "https://pulseops.co",
+    website: "https://www.mongodb.com",
     sector: "Healthcare IT",
     location: "Chicago, US",
     stage: "Series A",
@@ -95,7 +95,7 @@ export const COMPANIES: Company[] = [
   {
     id: "atlas-quantum",
     name: "Atlas Quantum",
-    website: "https://atlasquantum.dev",
+    website: "https://github.com",
     sector: "Developer Tools",
     location: "Seattle, US",
     stage: "Seed",
